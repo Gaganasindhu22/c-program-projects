@@ -1,0 +1,25 @@
+#include<stdio.h>
+int main()
+{
+    int ascii;
+    char ch,c;
+    printf("Enter the character:");
+    scanf("%c",&ch);
+    ascii=(int)ch;
+    if(ascii>=65 && ascii<=90)
+    {
+        ascii+=32;
+        c=(char)ascii;
+        printf(" The other case is %c",c);
+        
+    }else if(ascii>=97 && ascii<=122){
+     ascii-=32;
+        c=(char)ascii;
+        printf("The other case is %c",c);
+    }
+    else
+    {
+        printf("Invalid character");
+    }
+    
+}
