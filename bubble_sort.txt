@@ -1,0 +1,30 @@
+
+#include <stdio.h>
+
+int main()
+{   int n;
+    printf("Enter the number of elements:");
+    scanf("%d",&n);
+    int arr[n];
+    for(int k=0;k<n;k++){
+        
+        scanf("%d",&arr[k]);
+    }
+    int l=sizeof(arr)/sizeof(arr[0]);
+    for(int i=0;i<l;i++)
+    {
+        for(int j=i+1;j<l;j++)
+        {
+            if(arr[i]>arr[j])
+            {
+                int temp=arr[i];
+                arr[i]=arr[j];
+                arr[j]=temp;
+            }
+        }
+    }
+    for(int i=0;i<l;i++)
+    {
+    printf("%d ",arr[i]);
+  }
+}
