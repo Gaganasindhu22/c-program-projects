@@ -1,0 +1,30 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+   char str[50];
+   printf("Ener the string:");
+   scanf("%s",&str);
+   char vowel[20]="aeiou";
+   
+   int len=strlen(str);
+   for(int i=0;i<len;i++)
+   {
+       int flag=1;
+       for( int j=0;j<5;j++)
+       {
+           if(str[i]==vowel[j])
+           {
+               flag=0;
+               break;
+           }
+       }
+       if(flag==1)
+       {
+           printf("%c ",str[i]);
+       }
+       
+   }
+}
+
+
